@@ -1,0 +1,50 @@
+############################
+# General
+############################
+.DS_Store
+.env
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+############################
+# Node.js (back_end_express)
+############################
+back_end_express/node_modules/
+back_end_express/.env
+back_end_express/dist/
+back_end_express/build/
+
+############################
+# Flutter (front_end_flutter)
+############################
+front_end_flutter/.dart_tool/
+front_end_flutter/.packages
+front_end_flutter/build/
+front_end_flutter/pubspec.lock
+
+# IDE
+front_end_flutter/.idea/
+front_end_flutter/*.iml
+
+# Android
+front_end_flutter/android/.gradle/
+front_end_flutter/android/app/build/
+front_end_flutter/android/local.properties
+
+# iOS
+front_end_flutter/ios/Pods/
+front_end_flutter/ios/.symlinks/
+front_end_flutter/ios/Flutter/ephemeral/
+front_end_flutter/ios/Flutter/App.framework
+front_end_flutter/ios/Flutter/Flutter.framework
+front_end_flutter/ios/Flutter/Generated.xcconfig
+
+# Web
+front_end_flutter/build/web/
+
+############################
+# VS Code
+############################
+.vscode/
